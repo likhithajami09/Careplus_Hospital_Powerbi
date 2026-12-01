@@ -15,13 +15,13 @@ Six CSV files (patients, doctors, rooms, appointments, treatments, date_table). 
 4. **Dashboards:** 5 objective pages plus an executive summary.
 
 ## Data Model
-![Model view](screenshots/02_model_view.png)
+![Model view](Screenshots/02_model_view.png)
 
 ## Dashboard Preview
-![Executive summary](screenshots/08_executive_summary.png)
-![Appointment demand](screenshots/03_demand.png)
-![Treatment performance](screenshots/05_treatment.png)
-![Doctors and rooms](screenshots/06_doctors_rooms.png)
+![Executive summary](Screenshots/08_executive_summary.png)
+![Appointment demand](Screenshots/03_demand.png)
+![Treatment performance](Screenshots/05_treatment.png)
+![Doctors and rooms](Screenshots/06_doctors_rooms.png)
 
 ## Key Insights
 - Only 70.4% of 3,500 treatments were completed; 25.7% ended rescheduled, cancelled or no-show.
