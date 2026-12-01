@@ -42,7 +42,3 @@ Power BI Desktop, Power Query, DAX
 ## Files
 - `CarePlus_Hospital_Analytics.pbix`: the Power BI report
 - `exports/CarePlus_Hospital_Report.pdf`: the full report as PDF
-- `docs/`: findings and recommendations
-
-## Author
-Likhi, B.Tech CSE (AI and ML) | [paste your LinkedIn link here]
